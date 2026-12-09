@@ -1,0 +1,28 @@
+aid: supabird-io
+name: SupaBird
+description: 'SupaBird is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/supabird-io/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-09'
+modified: '2026-12-09'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://supabird.io
+- type: Documentation
+  url: https://api.supabird.io/v1/docs
+x-submission-notes: OpenAPI https://api.supabird.io/v1/openapi.json; remote MCP https://api.supabird.io/mcp
+  (OAuth)
+x-submission-probe: openapi 200, fake 404
