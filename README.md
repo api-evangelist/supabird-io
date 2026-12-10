@@ -72,11 +72,50 @@ SupaBird provides a platform that helps creators grow their presence on X (forme
 
 Everything profiled for SupaBird is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/supabird-io/](https://apis.io/providers/supabird-io/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (7)
 
-- SupaBird API — Schedule posts on X, LinkedIn, Threads, Bluesky, Instagram and TikTok, manage drafts, ideas, analytics and posting slots.
+- [SupaBird Account API](https://apis.io/apis/supabird-io/supabird-io-account-api/) — The Account API from SupaBird, for account.
+- [SupaBird Analytics API](https://apis.io/apis/supabird-io/supabird-io-analytics-api/) — The Analytics API from SupaBird, for analytics.
+- [SupaBird Ideas API](https://apis.io/apis/supabird-io/supabird-io-ideas-api/) — The Ideas API from SupaBird, for ideas.
+- [SupaBird Library API](https://apis.io/apis/supabird-io/supabird-io-library-api/) — Drafts and saved posts
+- [SupaBird Media API](https://apis.io/apis/supabird-io/supabird-io-media-api/) — The Media API from SupaBird, for media.
+- [SupaBird Posting slots API](https://apis.io/apis/supabird-io/supabird-io-posting-slots-api/) — The Posting slots API from SupaBird, for posting slots.
+- [SupaBird Posts API](https://apis.io/apis/supabird-io/supabird-io-posts-api/) — The Posts API from SupaBird, for posts.
 
-_These APIs get their own pages on APIs.io at the next catalog build, and this README is re-rendered with links when they do._
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [SupaBird Agentic Access](https://apis.io/agentic-access/supabird-io/supabird-io-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Supabird Io Context](https://apis.io/jsonld/supabird-io/supabird-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SupaBird API Rules](https://apis.io/rules/supabird-io/supabird-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [SupaBird Authentication](https://apis.io/security/supabird-io/supabird-io-authentication/)
+- [SupaBird Domain Security](https://apis.io/security/supabird-io/supabird-io-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [SupaBird Scopes](https://apis.io/scopes/supabird-io/supabird-io-scopes/)
 
 ## Where to find this API
 
@@ -84,10 +123,61 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://supabird.io)
 - [Documentation](https://api.supabird.io/v1/docs)
+- [Getting started](https://api.supabird.io/v1/docs/authentication)
+- [Support](https://supabird.io/support/support-home)
+- [Blog](https://supabird.io/blog)
+- [Terms of service](https://supabird.io/terms)
+- [Privacy policy](https://supabird.io/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/supabird-io/](https://apis.io/providers/supabird-io/).
+**Kin Score 46.3** — developing · rubric 0.34.0 · scored 2026-12-10
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 61.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 45.8 |
+| Access clarity | 17.0 |
+
+**Agent readiness 59.5** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 26.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/supabird-io/](https://apis.io/providers/supabird-io/).
 
 ## How this profile is made
 
